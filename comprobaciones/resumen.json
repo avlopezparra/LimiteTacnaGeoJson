@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Límite norte",
+  "grupo": "Límite norte de Chile en la provincia de Tacna (1884-1929).kml",
+  "km": 59.5,
+  "categoria": "limites",
+  "archivo": "limite_norte"
+ },
+ {
+  "nombre": "Río Sama",
+  "grupo": "Límite norte de Chile en la provincia de Tacna (1884-1929).kml",
+  "descripcion": "Definido como límite en el tratado de Ancón.",
+  "km": 114.7,
+  "categoria": "trazados",
+  "archivo": "rio_sama"
+ },
+ {
+  "nombre": "Interpretación del Perú del río Sama en el río Ticalaco + montañas",
+  "grupo": "Límite norte de Chile en la provincia de Tacna (1884-1929).kml",
+  "descripcion": "Interpretación del límite por parte de Perú del río Ticalaco como continuidad del Sama y límite internacional. Los indicios expresan de que fue el límite de facto de la zona.",
+  "km": 70.9,
+  "categoria": "trazados",
+  "archivo": "interpretacion_del_peru_del_rio_sama_en_el_rio_ticalaco_montanas"
+ },
+ {
+  "nombre": "Límite internacional tras la entrega de Tarata (1925-1929)",
+  "grupo": "Límite norte de Chile en la provincia de Tacna (1884-1929).kml",
+  "descripcion": "En 1925 se entrega Tarata y esta parte pasa a ser el límite internacional en reemplazo del anterior.",
+  "km": 88.2,
+  "categoria": "limites",
+  "archivo": "limite_internacional_tras_la_entrega_de_tarata_1925_1929"
+ },
+ {
+  "nombre": "Interpretación de Chile del río Sama en el río Yabroco o Cano",
+  "grupo": "Límite norte de Chile en la provincia de Tacna (1884-1929).kml",
+  "descripcion": "Interpretación del límite por parte de Chile del río Yabroco o Cano como continuidad del Sama.",
+  "km": 45.5,
+  "categoria": "trazados",
+  "archivo": "interpretacion_de_chile_del_rio_sama_en_el_rio_yabroco_o_cano"
+ }
+]
